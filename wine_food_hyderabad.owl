@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="https://example.org/wine-food#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/wine-food#Flatbread">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#QubaniKaMeetha">
+    <rdf:type rdf:resource="https://example.org/wine-food#Sweet"/>
+    <rdfs:label xml:lang="en">Qubani ka Meetha</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Riesling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Fruit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Food"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Riesling">
+    <rdf:type rdf:resource="https://example.org/wine-food#Wine"/>
+    <rdfs:label xml:lang="en">Aromatic white wine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#VegetarianDish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#HyderabadiDish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#RiceDish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#HyderabadiDish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Bread">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Food"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#RedWine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Wine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Cheese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Food"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Haleem">
+    <rdf:type rdf:resource="https://example.org/wine-food#MeatDish"/>
+    <rdfs:label xml:lang="en">Haleem</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Shiraz"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Merlot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#DoubleKaMeetha">
+    <rdf:type rdf:resource="https://example.org/wine-food#Sweet"/>
+    <rdfs:label xml:lang="en">Double ka Meetha</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Focaccia">
+    <rdf:type rdf:resource="https://example.org/wine-food#LeavenedBread"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#CabernetSauvignon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Pita">
+    <rdf:type rdf:resource="https://example.org/wine-food#Flatbread"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#PatharKaGosht">
+    <rdf:type rdf:resource="https://example.org/wine-food#MeatDish"/>
+    <rdfs:label xml:lang="en">Pathar ka Gosht</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#CabernetSauvignon"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Shiraz"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#HyderabadiKebabs">
+    <rdf:type rdf:resource="https://example.org/wine-food#MeatDish"/>
+    <rdfs:label xml:lang="en">Hyderabadi Kebabs</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#CabernetSauvignon"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Merlot"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#PinotNoir"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Food">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Lukhmi">
+    <rdf:type rdf:resource="https://example.org/wine-food#Snack"/>
+    <rdfs:label xml:lang="en">Lukhmi</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#PinotNoir"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Naan">
+    <rdf:type rdf:resource="https://example.org/wine-food#Flatbread"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#PinotNoir"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#KhattiDal">
+    <rdf:type rdf:resource="https://example.org/wine-food#Curry"/>
+    <rdfs:label xml:lang="en">Khatti Dal</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Riesling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#OsmaniaBiscuit">
+    <rdf:type rdf:resource="https://example.org/wine-food#Snack"/>
+    <rdfs:label xml:lang="en">Osmania Biscuit</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#HyderabadiVegetableBiryani">
+    <rdf:type rdf:resource="https://example.org/wine-food#RiceDish"/>
+    <rdfs:label xml:lang="en">Hyderabadi Vegetable Biryani</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Riesling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#BagaraAnnam">
+    <rdf:type rdf:resource="https://example.org/wine-food#RiceDish"/>
+    <rdfs:label xml:lang="en">Bagara Annam</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#PinotNoir"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#LeavenedBread">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#WhiteWine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Wine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#pairsWellWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/wine-food#Food"/>
+    <rdfs:range rdf:resource="https://example.org/wine-food#Wine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#BagaraBaingan">
+    <rdf:type rdf:resource="https://example.org/wine-food#VegetarianDish"/>
+    <rdfs:label xml:lang="en">Bagara Baingan</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Riesling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Shiraz">
+    <rdf:type rdf:resource="https://example.org/wine-food#Wine"/>
+    <rdfs:label xml:lang="en">Bold red wine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#HyderabadiMuttonBiryani">
+    <rdf:type rdf:resource="https://example.org/wine-food#RiceDish"/>
+    <rdfs:label xml:lang="en">Hyderabadi Mutton Biryani</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Shiraz"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Sourdough">
+    <rdf:type rdf:resource="https://example.org/wine-food#LeavenedBread"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#CabernetSauvignon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Marag">
+    <rdf:type rdf:resource="https://example.org/wine-food#MeatDish"/>
+    <rdfs:label xml:lang="en">Marag</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#HyderabadiChickenBiryani">
+    <rdf:type rdf:resource="https://example.org/wine-food#RiceDish"/>
+    <rdfs:label xml:lang="en">Hyderabadi Chicken Biryani</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Merlot"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#PinotNoir"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Curry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#HyderabadiDish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Sweet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#HyderabadiDish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#MirchiKaSalan">
+    <rdf:type rdf:resource="https://example.org/wine-food#Curry"/>
+    <rdfs:label xml:lang="en">Mirchi ka Salan</rdfs:label>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Riesling"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#MeatDish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#HyderabadiDish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Wine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#HyderabadiDish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Food"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Baguette">
+    <rdf:type rdf:resource="https://example.org/wine-food#LeavenedBread"/>
+    <pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Snack">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#HyderabadiDish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Merlot">
+    <rdf:type rdf:resource="https://example.org/wine-food#Wine"/>
+    <rdfs:label xml:lang="en">Medium-bodied red wine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#PinotNoir">
+    <rdf:type rdf:resource="https://example.org/wine-food#RedWine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Chardonnay">
+    <rdf:type rdf:resource="https://example.org/wine-food#WhiteWine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#CabernetSauvignon">
+    <rdf:type rdf:resource="https://example.org/wine-food#RedWine"/>
+  </rdf:Description>
+</rdf:RDF>
